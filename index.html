@@ -147,7 +147,67 @@ button,input{font:inherit;color:inherit}
 
 reply: { "reply": "Plan: 1) ... 2) ... 3) ...", "tokens": 1200 }</pre>
     <ul><li>Your endpoint must allow requests from the page (CORS). Keep API keys on your server, never inside this file.</li><li><code>tokens</code> is optional; it is added to that agent's spend on the ledger.</li><li>Approvals stay in the office: an agent still raises a hand and waits for your OK before it starts.</li></ul>
-    <div class="row3"><button class="tbtn solid" id="setupDl">Download the office</button><button class="tbtn" id="setupOk">Back to the office</button></div>
+    <!--words--><!--ui-only--><style>.ui-words{margin:30px 0 0}.ui-words h2{margin:30px 0 12px}.ui-words p{margin:0 0 14px}.ui-words ul,.ui-words ol{margin:0 0 22px;padding-left:22px;display:grid;gap:8px}.ui-words+h2{margin-top:30px}.ui-words li{margin:0}.ui-words code{white-space:normal;overflow-wrap:anywhere}.ui-words li>code:first-child{margin-right:.45em}.ui-words a{color:inherit}</style><div class="ui-words" style="margin-top:0"><h2>What this office is for</h2>
+<p>People who work with AI agents often watch text scroll by in a dark window. It is accurate and dull, and it hides the one question that matters: is anybody waiting for me? The Boss Office answers it with a picture. If somebody needs your decision, a hand goes up. If somebody is resting, you see them at the pool table. If the money is running low, the stacks on the floor get smaller.</p>
+<p>On this page the crew is pretend. The plans, replies and numbers are samples. You can enjoy it as a toy, use it to explain approvals and budgets to people who have never seen an agent, or take the file and connect it to your own system.</p>
+<h2>A five-minute tour</h2>
+<ol>
+<li>Look for the raised hand and click it. You will read a plan before any work begins.</li>
+<li>Ask for a change first. Type something like "do only last month", the way you would with a real colleague. The replies here are canned, but the habit is real.</li>
+<li>Approve it and watch the desk.</li>
+<li>Open the ledger on the side. It shows how much of today's budget has been used and who used it.</li>
+<li>Click the secretary to see what is next on the calendar.</li>
+<li>Turn on the music, the alerts and the office noise separately. The sliders in the top bar control each one.</li>
+</ol>
+<h2>Why ask before acting?</h2>
+<p>A person who is new at a job does not send the big email on day one without showing it to someone. Software that can act on its own deserves the same rule. A plan takes ten seconds to read. Undoing a wrong action can take a day, and sometimes it cannot be undone at all.</p>
+<p>A good plan tells you four things: what will be done, what will be touched, how you will know that it worked, and what it will cost. If one of them is missing, send it back. You do not need to be an engineer to ask "and what happens if this goes wrong?"</p>
+<p>Not everything needs a hand in the air. Reading a file or drafting a text can go ahead without you. Sending, deleting, paying and publishing should always wait. Draw that line once, write it down, and the crew will interrupt you less often and at better moments.</p>
+<h2>Tokens and the pile of cash</h2>
+<p>Language models are usually paid for by the token, which is a small piece of text. In English, a token is roughly three quarters of a word, so a thousand tokens is about 750 words. Both what you send and what comes back are counted. Long conversations cost more, since the earlier messages are normally sent again every time.</p>
+<p>The office turns that into cash you can see. The sample budget is 1.6 million tokens a day, and each stack on the floor stands for 25 thousand. At the sample price of 9 dollars per million, a full day would cost 14.40 dollars. Your provider's prices will be different, and they often charge more for output than for input, so put an average into the settings and check it against your bill.</p>
+<p>When the cash is gone, an alarm rings and work stops. That may feel strict until you have seen a loop run all night. A hard limit is the cheapest insurance there is.</p>
+<h2>Ideas for naming your crew</h2>
+<p>Give every agent one clear job. "Assistant" is not a job. These are easier to manage:</p>
+<ul>
+<li><b>The reader</b> summarises long documents and lists the open questions.</li>
+<li><b>The checker</b> compares numbers between two reports and points at differences.</li>
+<li><b>The writer</b> drafts replies in your tone, and never sends them.</li>
+<li><b>The librarian</b> files things and tells you where they went.</li>
+<li><b>The sceptic</b> reads everybody's plan and looks for the weak point. This one earns its salary.</li>
+</ul>
+<p>Names and hats are not only decoration. When five things are happening, "Joy is waiting" is easier to remember than "process 4 is waiting". Use names that your team will find friendly, and avoid the names of real colleagues unless they have agreed. Nobody wants to see a small version of themselves asleep on a sofa.</p>
+<h2>Using it to explain AI at work</h2>
+<p>Put the office on a big screen at the start of a meeting and let someone who has never used an agent be the boss. Ask them to approve or reject three plans. Within a few minutes the group will be talking about the right things: who is allowed to approve, what the limit should be, and who gets called when something breaks.</p>
+<p>For a class, give each student one agent and ask them to write its job description in two sentences. Then ask what that agent must never do. The second list is always more interesting than the first.</p>
+<h2>Before you connect real agents</h2>
+<p>The Setup steps above explain the technical part. These are the questions to settle first.</p>
+<ul>
+<li><b>Keys.</b> Keep them on your own server. Anyone who opens the HTML file in a text editor can read everything inside it.</li>
+<li><b>Permissions.</b> Give the agent access to the smallest set of files and tools it needs. Add more later.</li>
+<li><b>A log.</b> Save who approved what, and when. This page forgets everything when you reload it, so the record has to live in your own system.</li>
+<li><b>A real stop.</b> The alarm in the office is a picture of a limit. Set a spending limit with your provider as well, because only that one can refuse a charge.</li>
+<li><b>Private data.</b> Decide which information may never be sent to a model, and tell the people who will use it.</li>
+<li><b>A test week.</b> Let the crew only propose. Compare the proposals with what you would have done. Allow actions after that, one kind at a time.</li>
+</ul>
+<h2>Making the room your own</h2>
+<p>Start small. Change the title, the boss's name and one agent, save the file and reload. If the page is blank, you probably lost a comma or a quotation mark, and undoing the last change will bring it back. Keep an untouched copy of the download, so you can always start again.</p>
+<p>Next, fill the calendar with things that really happen in your day. The secretary becomes useful once she reminds you about your own stand-up and not a sample one. Then replace the sample jobs with real ones from last week. A demo with familiar work in it convinces people much faster than one about imaginary customers.</p>
+<h2>If it runs slowly</h2>
+<p>The office is a live 3D scene, and an older laptop may get warm. Close other tabs that show video, plug in the charger and make the window smaller. On a phone the room is narrow, so turn it sideways. If the picture never appears, the 3D engine could not be loaded. Check the connection, reload, and see whether a content blocker is stopping it.</p>
+<h2>More questions</h2>
+<details><summary>Can I use the downloaded file at work?</summary><p>Yes. It is one HTML file with sample data. Ask your IT team before you connect it to a company system, and do not put passwords or customer names in it.</p></details>
+<details><summary>Can two people share one office?</summary><p>Not with the file alone. Each person who opens it has a separate copy. To share a real state, your own server has to store it and send it to both.</p></details>
+<details><summary>Do approvals here change anything outside?</summary><p>No. In the demo, approving a plan only moves the characters. Something outside can happen only after you connect your own endpoint and program it to act.</p></details>
+
+<h2>A practice exercise: write a better request</h2>
+<p>Open any agent and give it a job in one vague sentence, such as "fix the report". Then write it again with four parts: the goal, the material, the limits and the way you will check it. For example: "Compare the March and April sales tables. List every product that dropped by more than ten percent. Do not change the files. I will check three of them by hand."</p>
+<p>The second version takes thirty seconds longer. With a real agent, it saves you two rounds of corrections, and corrections use tokens too. This habit is worth more than any setting in the file.</p>
+<h2>Reading the ledger like a manager</h2>
+<p>Look at who spends the most, and then ask whether that person does the most useful work. High spending is not bad by itself. Someone who reads long documents will always cost more than someone who writes short replies. What deserves a closer look is an agent whose spending rises while its results stay the same. Usually it is reading the same material again and again, or trying a task that was never clear.</p>
+<p>Check the unused part too. If half of the cash is left every evening, lower the limit. A budget that is never felt will not protect you on the day something goes wrong.</p>
+<h2>Why give them breaks?</h2>
+<p>Software does not get tired, so the pool table and the nap room are a joke. They also show you something real at a glance: which agents have nothing to do. If four of seven are playing darts all day, you may have built a bigger crew than you need. Begin with two or three, and hire when the desks are full.</p></div><!--/ui-only--><!--/words--><div class="row3"><button class="tbtn solid" id="setupDl">Download the office</button><button class="tbtn" id="setupOk">Back to the office</button></div>
   </div>
 </dialog>
 <main class="app">
@@ -639,7 +699,7 @@ $('oName').textContent=CONFIG.office;$('oTag').textContent=CONFIG.tagline;docume
 async function downloadOffice(){
   let html='';try{const r=await fetch(location.href,{cache:'no-store'});if(r.ok)html=await r.text()}catch(e){}
   if(!/<\/html>/i.test(html))html=window.__OFFICE_SRC__||('<!DOCTYPE html>\n'+document.documentElement.outerHTML);
-  html=html.replace(/<!--ui-only-->[\s\S]*?<!--\/ui-only-->\n?/g,'');
+  html=html.replace(/<!--ui-only[-]->[\s\S]*?<!--\/ui-only-->\n?/g,'');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='boss-office.html';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000);
   toast('Saved boss-office.html. Open Setup for the next steps.',3500)}
 const sd=$('setupDlg');
